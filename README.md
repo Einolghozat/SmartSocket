@@ -36,7 +36,7 @@ The AP permits up to eight Wi-Fi clients, with up to eight WebSocket sessions ac
 
 | Item | Connection |
 | --- | --- |
-| Relay module IN | D1 / GPIO5 |
+| Relay module IN | D4 |
 | Relay logic ground | Board GND |
 | Relay power | According to the module specification |
 | Default polarity | Active LOW |
