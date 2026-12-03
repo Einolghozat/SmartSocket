@@ -1,0 +1,15 @@
+.pio/
+.vscode/
+app/.dart_tool/
+app/.flutter-plugins*
+app/.metadata
+app/build/
+app/.bootstrap-*/
+app/android/.gradle/
+app/android/local.properties
+app/ios/Pods/
+app/ios/.symlinks/
+app/ios/Flutter/Generated.xcconfig
+app/ios/Flutter/flutter_export_environment.sh
+*.log
+

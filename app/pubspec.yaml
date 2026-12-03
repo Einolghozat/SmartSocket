@@ -1,0 +1,19 @@
+name: smart_socket
+description: "Local ESP8266 smart socket control"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.5.5
+  package_info_plus: ^10.2.2
+  file_picker: ^12.2.0
+
+flutter:
+  uses-material-design: true
